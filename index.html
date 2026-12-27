@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>LAST CITY — Tumble Studio</title>
+<link rel="stylesheet" href="style.css">
+<script src="assets.js"></script>
+</head>
+<body>
+<div id="game"><canvas id="c" width="960" height="540"></canvas></div>
+<div id="hud">
+ <div class="watch"><small>DAY 01</small><strong id="clock">08:00</strong><span>MON · 18°</span></div>
+ <div class="vitals"><div class="vital"><i id="hpbar"></i><b>♥ HEALTH <span id="hpnum">100</span></b></div><div class="vital"><i id="foodbar"></i><b>● FOOD <span id="foodnum">86</span></b></div><div class="vital"><i id="waterbar"></i><b>◆ WATER <span id="waternum">92</span></b></div></div>
+ <div class="brand">TUMBLE STUDIO · LAST CITY</div>
+ <div class="topright"><button class="ui-btn" id="mapBtn">MAP [M]</button><button class="ui-btn" id="bagBtn">BAG [I]</button><button class="ui-btn" id="fullBtn">⛶ FULL</button></div>
+ <div class="crosshair"></div><div id="stats"></div><div id="bossbox"><span id="bossname"></span><div id="bossbar"><i id="bossfill"></i></div></div><div id="weps"></div><div id="ammobar"><span id="ammo"></span><button class="ui-btn" id="relBtn">⟳ [R]</button><button class="ui-btn" id="buyBtn">+AMMO ¢25 [B]</button></div>
+ <div class="panel" id="win"><h2>🏆 VICTORY!</h2><p id="wintext"></p><button id="next">NEXT WAVE</button></div><div id="toast"></div>
+ <div class="bottomleft"><div class="slot wide"><kbd>Q</kbd><span class="emoji">🎒</span><small>Bag</small></div><div class="slot wide"><kbd>M</kbd><span class="emoji">🗺️</span><small>Map</small></div></div>
+ <div class="bottomright">
+  <div class="slot active"><kbd>1</kbd><span class="emoji">🔪</span><small>Knife</small></div>
+  <div class="slot"><kbd>2</kbd><span class="emoji">🧴</span><small>Medkit</small></div>
+  <div class="slot"><kbd>3</kbd><span class="emoji">🥫</span><small>Food</small></div>
+  <div class="slot"><kbd>4</kbd><span class="emoji">💧</span><small>Water</small></div>
+  <div class="slot"><kbd>5</kbd><span class="emoji">🔦</span><small>Torch</small></div>
+ </div>
+ <div id="mobile"><div class="dpad"><button data-k="w">▲</button><button data-k="a">◀</button><button data-k="s">▼</button><button data-k="d">▶</button></div><button class="hit" id="runBtn">RUN</button><button class="hit" id="mobileHit">ATTACK</button></div>
+ <div class="panel" id="inventory"><h2>🎒 BACKPACK</h2><p>Survivor inventory</p><p>Weapons: keys 1-6 · Supplies: 7 medkit, 8 food, 9 water, 0 torch<br>🪵 Materials ×<span id="materials">0</span></p><button onclick="closePanels()">CLOSE</button></div>
+ <div class="panel" id="mapPanel"><h2>🗺️ MAP</h2><canvas id="mini" width="320" height="221"></canvas><p>CENTRAL DISTRICT<br>Find supplies and stay away from the hordes.</p><button onclick="closePanels()">CLOSE</button></div>
+ <div class="panel" id="start"><div class="sub">TUMBLE STUDIO PRESENTS</div><h1>LAST CITY</h1><p>The city has fallen. Explore, scavenge and avoid the infected.</p><button id="play">ENTER THE CITY</button><p>WASD / ARROWS move · SHIFT run · SPACE or click attack · R reload · I backpack · M map</p></div>
+ <div class="panel" id="gameover"><h2>YOU WERE OVERRUN</h2><p>The city is still full of infected.</p><button id="retry">TRY AGAIN</button></div>
+</div>
+<script src="js/01.js"></script>
+<script src="js/02.js"></script>
+<script src="js/03.js"></script>
+<script src="js/04.js"></script>
+<script src="js/05.js"></script>
+<script src="js/06.js"></script>
+<script src="js/07.js"></script>
+<script src="js/08.js"></script>
+<script src="js/09.js"></script>
+<script src="js/10.js"></script>
+<script src="js/11.js"></script>
+<script src="js/12.js"></script>
+<script src="js/13.js"></script><script src="js/14.js"></script><script src="js/15.js"></script><script src="js/16.js"></script><script src="js/17.js"></script><script src="js/18.js"></script><script src="js/19.js"></script><script src="js/20.js"></script>
+</body></html>
